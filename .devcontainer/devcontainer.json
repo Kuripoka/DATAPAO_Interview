@@ -1,0 +1,24 @@
+{
+  "name": "Coding Interview",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {}
+  },
+  "postCreateCommand": "([ -f requirements.txt ] && pip install -r requirements.txt || pip install pytest); npm install -g @anthropic-ai/claude-code @openai/codex",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vsliveshare.vsliveshare",
+        "ms-python.python",
+        "mechatroner.rainbow-csv",
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "anthropic.claude-code",
+        "openai.chatgpt"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      }
+    }
+  }
+}
